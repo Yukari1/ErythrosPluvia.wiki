@@ -8,3 +8,6 @@ Players can obviously move on a 2D plane from left to right with a gravity setti
 Various Items affect navigation as well. These are listed below with a brief explanation:
 
 Placeholder.
+
+Jump Diagram:
+![](http://i.imgur.com/FJYMaOi.png)
