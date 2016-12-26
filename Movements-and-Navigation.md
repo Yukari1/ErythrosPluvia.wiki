@@ -1,4 +1,4 @@
-MOVEMENTS AND NAVIGATION
+### MOVEMENTS AND NAVIGATION
 
 On menus options are selected using WASD and the cursor. Left click selects an option while right click cancels/exits out of a menu. Pressing space will also select an option and escape cancels.
 
